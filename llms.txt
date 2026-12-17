@@ -1,0 +1,24 @@
+# Northloop Apps
+
+> Northloop Apps cria aplicativos simples para o progresso do dia a dia ("Simple apps for everyday progress"). Site oficial trilíngue: português (pt-BR) na raiz, espanhol neutro (es-419, América Latina) em /es/ e português adaptado para Angola, Moçambique e Cabo Verde (pt-AO) em /pt-ao/. Contato oficial único: northloopapps@gmail.com.
+
+## Apps
+
+- [Primeiro Currículo](https://dnschuelter.github.io/apps/primeiro-curriculo.html): aplicativo Android gratuito, com anúncios e sem compras no app, para criar currículo para primeiro emprego e jovem aprendiz, mesmo sem experiência, e gerar o PDF no celular. Sem cadastro; os dados do currículo ficam somente no aparelho.
+- [Primer Currículum (es-419)](https://dnschuelter.github.io/es/apps/primer-curriculo.html): aplicación Android gratuita, con anuncios y sin compras en la aplicación, para crear tu currículum u hoja de vida para tu primer empleo, sin experiencia, y generar el PDF en tu celular. Sin registro; los datos quedan solo en el celular.
+- [Primeiro Currículo (pt-AO)](https://dnschuelter.github.io/pt-ao/apps/primeiro-curriculo.html): aplicação Android gratuita, com anúncios e sem compras na aplicação, para preparar o currículo para o primeiro emprego, mesmo sem experiência, e gerar o PDF no telemóvel. Sem registo; os dados ficam somente no telemóvel.
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.primeirocurriculo
+
+## Páginas principais por idioma
+
+- Português (pt-BR): [início](https://dnschuelter.github.io/), [app](https://dnschuelter.github.io/apps/primeiro-curriculo.html), [suporte](https://dnschuelter.github.io/support.html), [política de privacidade](https://dnschuelter.github.io/policy.html)
+- Español (es-419): [inicio](https://dnschuelter.github.io/es/), [aplicación](https://dnschuelter.github.io/es/apps/primer-curriculo.html), [soporte](https://dnschuelter.github.io/es/support.html), [política de privacidad](https://dnschuelter.github.io/es/policy.html)
+- Português África (pt-AO): [início](https://dnschuelter.github.io/pt-ao/), [aplicação](https://dnschuelter.github.io/pt-ao/apps/primeiro-curriculo.html), [suporte](https://dnschuelter.github.io/pt-ao/support.html), [política de privacidade](https://dnschuelter.github.io/pt-ao/policy.html)
+
+## Contato e política
+
+- Suporte e contato oficial: northloopapps@gmail.com
+- Política de privacidade (pt-BR): https://dnschuelter.github.io/policy.html
+- Política de privacidad (es-419): https://dnschuelter.github.io/es/policy.html
+- Política de privacidade (pt-AO): https://dnschuelter.github.io/pt-ao/policy.html
+- Sitemap: https://dnschuelter.github.io/sitemap.xml
