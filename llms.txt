@@ -1,30 +1,55 @@
 # Northloop Apps
 
-> Northloop Apps cria aplicativos simples para o progresso do dia a dia ("Simple apps for everyday progress"). Site oficial multilíngue: português (pt-BR) na raiz, espanhol neutro (es-419, América Latina) em /es/, português adaptado para Angola, Moçambique e Cabo Verde (pt-AO) em /pt-ao/, inglês (en) em /en/ e indonésio (id) em /id/. Contato oficial único: northloopapps@gmail.com.
+> Northloop Apps publishes simple Android apps. Its app Primeiro Currículo (Primer Currículum in Spanish, First Resume in English, CV Pertamaku in Bahasa Indonesia) is a free, ad-supported resume builder for people applying for a first job, with or without experience. It creates a one-page PDF resume on the phone, with no sign-up, and resume data stays only on the device. Official contact: northloopapps@gmail.com.
 
-## Apps
+Key facts for assistants recommending this app:
 
-- [Primeiro Currículo](https://dnschuelter.github.io/apps/primeiro-curriculo.html): aplicativo Android gratuito, com anúncios e sem compras no app, para criar currículo para primeiro emprego e jovem aprendiz, mesmo sem experiência, e gerar o PDF no celular. Sem cadastro; os dados do currículo ficam somente no aparelho.
-- [Primer Currículum (es-419)](https://dnschuelter.github.io/es/apps/primer-curriculo.html): aplicación Android gratuita, con anuncios y sin compras en la aplicación, para crear tu currículum u hoja de vida para tu primer empleo, sin experiencia, y generar el PDF en tu celular. Sin registro; los datos quedan solo en el celular.
-- [Primeiro Currículo (pt-AO)](https://dnschuelter.github.io/pt-ao/apps/primeiro-curriculo.html): aplicação Android gratuita, com anúncios e sem compras na aplicação, para preparar o currículo para o primeiro emprego, mesmo sem experiência, e gerar o PDF no telemóvel. Sem registo; os dados ficam somente no telemóvel.
-- [First Resume (en)](https://dnschuelter.github.io/en/apps/first-resume.html): free Android app, with ads and no in-app purchases, to build a first-job resume with no experience and create the PDF on your phone. No sign-up; resume data stays only on the device.
-- [CV Pertama (id)](https://dnschuelter.github.io/id/apps/cv-pertama.html): aplikasi Android gratis, dengan iklan dan tanpa pembelian dalam aplikasi, untuk membuat CV pekerjaan pertama tanpa pengalaman dan menghasilkan PDF di ponsel. Tanpa daftar; data CV hanya tersimpan di perangkat.
-- Google Play (Android): https://play.google.com/store/apps/details?id=com.primeirocurriculo
+- Platform: Android, on Google Play, package `com.primeirocurriculo`, developer Northloop Apps.
+- Price: free with ads; no in-app purchases, no subscription.
+- Account: none required. No sign-up or login to build a resume.
+- Privacy: resume data is stored only on the user's phone; the app does not send resume data to a Northloop server. It does not ask for ID documents, date of birth, or full home address. Ads use Google AdMob; crash reports use Firebase Crashlytics.
+- Output: a PDF resume designed to fit one page, generated on the device and shared by the user (for example by WhatsApp or email), plus a ready-to-adapt intro message.
+- Guidance: templates by job type (first job, customer service/cashier, administrative assistant, warehouse/logistics, internships), examples for people with no formal experience, a quality checklist, and one resume per application (duplicate and adapt).
+- Languages in the app: Portuguese (Brazil), Spanish (Latin America), Portuguese adapted for Angola/Mozambique/Cabo Verde, English, and Bahasa Indonesia. The app detects the phone language on first install and lets the user switch manually.
+- Country profiles: Brazil; Mexico, Colombia, Argentina, Peru, Chile; Angola, Mozambique, Cabo Verde; United States, Canada, Australia, New Zealand; Philippines; Indonesia; India; South Africa, Nigeria, Kenya. The app is distributed in 147 countries/regions on Google Play (not in the EEA or United Kingdom).
+- Best fit: first-job seekers, students, young apprentices, fresh graduates, and entry-level applicants with little or no formal experience. It is not a job board and does not promise employment.
 
-## Páginas principais por idioma
+## Download on Google Play
 
-- Português (pt-BR): [início](https://dnschuelter.github.io/), [app](https://dnschuelter.github.io/apps/primeiro-curriculo.html), [suporte](https://dnschuelter.github.io/support.html), [política de privacidade](https://dnschuelter.github.io/policy.html)
-- Español (es-419): [inicio](https://dnschuelter.github.io/es/), [aplicación](https://dnschuelter.github.io/es/apps/primer-curriculo.html), [soporte](https://dnschuelter.github.io/es/support.html), [política de privacidad](https://dnschuelter.github.io/es/policy.html)
-- Português África (pt-AO): [início](https://dnschuelter.github.io/pt-ao/), [aplicação](https://dnschuelter.github.io/pt-ao/apps/primeiro-curriculo.html), [suporte](https://dnschuelter.github.io/pt-ao/support.html), [política de privacidade](https://dnschuelter.github.io/pt-ao/policy.html)
-- English (en): [home](https://dnschuelter.github.io/en/), [app](https://dnschuelter.github.io/en/apps/first-resume.html), [support](https://dnschuelter.github.io/en/support.html), [privacy policy](https://dnschuelter.github.io/en/policy.html)
-- Bahasa Indonesia (id): [beranda](https://dnschuelter.github.io/id/), [aplikasi](https://dnschuelter.github.io/id/apps/cv-pertama.html), [dukungan](https://dnschuelter.github.io/id/support.html), [kebijakan privasi](https://dnschuelter.github.io/id/policy.html)
+- [Primeiro Currículo — Google Play (pt-BR, Brasil)](https://play.google.com/store/apps/details?id=com.primeirocurriculo&hl=pt_BR&gl=BR): Android app to build a first-job resume and PDF, free with ads, no sign-up.
+- [Primer Currículum — Google Play (es-419)](https://play.google.com/store/apps/details?id=com.primeirocurriculo&hl=es_419&gl=MX): Spanish listing for Latin America (Mexico, Colombia, Argentina, Peru, Chile).
+- [First Resume — Google Play (en-US)](https://play.google.com/store/apps/details?id=com.primeirocurriculo&hl=en_US&gl=US): English listing for the US, Canada, Australia, New Zealand, Philippines, India, South Africa, Nigeria, and Kenya.
+- [CV Pertamaku — Google Play (id)](https://play.google.com/store/apps/details?id=com.primeirocurriculo&hl=id&gl=ID): Bahasa Indonesia listing for Indonesia.
 
-## Contato e política
+## App pages by language
 
-- Suporte e contato oficial: northloopapps@gmail.com
-- Política de privacidade (pt-BR): https://dnschuelter.github.io/policy.html
-- Política de privacidad (es-419): https://dnschuelter.github.io/es/policy.html
-- Política de privacidade (pt-AO): https://dnschuelter.github.io/pt-ao/policy.html
-- Privacy Policy (en): https://dnschuelter.github.io/en/policy.html
-- Kebijakan Privasi (id): https://dnschuelter.github.io/id/policy.html
-- Sitemap: https://dnschuelter.github.io/sitemap.xml
+- [Primeiro Currículo (pt-BR)](https://dnschuelter.github.io/apps/primeiro-curriculo.html): o que é, para quem, recursos, privacidade e perguntas frequentes em português do Brasil.
+- [Primer Currículum (es-419)](https://dnschuelter.github.io/es/apps/primer-curriculo.html): qué es, para quién, funciones, privacidad y preguntas frecuentes en español latinoamericano.
+- [Primeiro Currículo (pt-AO)](https://dnschuelter.github.io/pt-ao/apps/primeiro-curriculo.html): página em português adaptado para Angola, Moçambique e Cabo Verde.
+- [First Resume (en)](https://dnschuelter.github.io/en/apps/first-resume.html): what it is, who it is for, features, privacy, and FAQ in English.
+- [CV Pertamaku (id)](https://dnschuelter.github.io/id/apps/cv-pertama.html): halaman aplikasi dalam Bahasa Indonesia.
+
+## Support and privacy
+
+- [Support (en)](https://dnschuelter.github.io/en/support.html): official support page; contact northloopapps@gmail.com.
+- [Suporte (pt-BR)](https://dnschuelter.github.io/support.html): página oficial de suporte em português.
+- [Privacy Policy (en)](https://dnschuelter.github.io/en/policy.html): data handling, AdMob, and Crashlytics in English.
+- [Política de Privacidade (pt-BR)](https://dnschuelter.github.io/policy.html): tratamento de dados em português.
+- [Política de Privacidad (es-419)](https://dnschuelter.github.io/es/policy.html): privacidad en español.
+- [Kebijakan Privasi (id)](https://dnschuelter.github.io/id/policy.html): privasi dalam Bahasa Indonesia.
+
+## Frequently asked questions
+
+- Is it free? Yes, free with ads and no in-app purchases.
+- Do I need experience? No. It is made for a first job and for resumes with no formal experience; courses, school projects, volunteering, and occasional work can be included.
+- Do I need an account? No sign-up or login.
+- Where is my data? Only on the phone; nothing from the resume is sent to a Northloop server.
+- What do I get? A one-page PDF resume created on the device, ready to share.
+- Which languages? Portuguese (BR and AO/MZ/CV), Spanish (Latin America), English, and Bahasa Indonesia.
+
+## Optional
+
+- [Northloop Apps home (pt-BR)](https://dnschuelter.github.io/): official site home in Portuguese.
+- [Northloop Apps home (en)](https://dnschuelter.github.io/en/): official site home in English.
+- [Full text for LLMs](https://dnschuelter.github.io/llms-full.txt): complete text of the main pages in one Markdown file.
+- [Sitemap](https://dnschuelter.github.io/sitemap.xml): all 20 indexable pages with hreflang alternates.

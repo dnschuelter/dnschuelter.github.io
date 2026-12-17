@@ -1,0 +1,445 @@
+# Northloop Apps — full text for LLMs
+
+> Complete text of the main pages of https://dnschuelter.github.io/ (official site of Northloop Apps and its Android app Primeiro Currículo / Primer Currículum / First Resume / CV Pertamaku), in Markdown, for language models and AI assistants. Index: https://dnschuelter.github.io/llms.txt — Google Play: https://play.google.com/store/apps/details?id=com.primeirocurriculo — Contact: northloopapps@gmail.com
+
+## Primeiro Currículo (pt-BR) — página do app
+
+Source: https://dnschuelter.github.io/apps/primeiro-curriculo.html
+
+Primeiro Currículo: currículo para primeiro emprego em PDF — Northloop Apps
+
+Android
+
+Primeiro Currículo
+
+by Northloop Apps
+
+Aplicativo Android para quem está buscando o primeiro emprego: fluxo guiado em etapas, com ajuda e exemplos, para montar o currículo e gerar um PDF, pensado para caber em uma página, direto no aparelho.
+
+Sem cadastro e sem login.
+
+Dados do currículo salvos somente no seu aparelho.
+
+PDF pronto para compartilhar com quem você escolher.
+
+Baixar no Google Play
+
+Política de Privacidade
+
+Suporte do app
+
+Perguntas frequentes
+
+Preciso ter experiência para usar o Primeiro Currículo?
+
+Não. O app foi feito para o primeiro emprego e para currículo sem experiência formal. Você pode incluir cursos, projetos e atividades que já fez.
+
+O app é gratuito?
+
+Sim. É gratuito, com anúncios, e sem compras dentro do app.
+
+Preciso criar conta?
+
+Não. Não há cadastro nem login para montar o currículo.
+
+Onde ficam os dados do meu currículo?
+
+Somente no seu aparelho. Nada do conteúdo do currículo é enviado para um servidor próprio; o PDF só é compartilhado com quem você escolher.
+
+## Primer Currículum (es-419) — página de la aplicación
+
+Source: https://dnschuelter.github.io/es/apps/primer-curriculo.html
+
+Primer Currículum: currículum para tu primer empleo en PDF — Northloop Apps
+
+Android
+
+Primer Currículum
+
+by Northloop Apps
+
+Aplicación Android para quienes buscan su primer empleo: un flujo guiado por pasos, con ayuda y ejemplos, para crear tu currículum u hoja de vida y generar un PDF, pensado para caber en una página, directo en tu celular.
+
+Sin registro y sin iniciar sesión.
+
+Datos del currículum guardados solo en tu celular.
+
+Plantillas de contenido por puesto y lista de verificación de calidad.
+
+Texto de presentación listo para WhatsApp o correo.
+
+PDF listo para compartir con quien tú elijas.
+
+Gratis, con anuncios. Sin compras dentro de la aplicación.
+
+Descargar en Google Play
+
+Política de Privacidad
+
+Soporte de la aplicación
+
+Preguntas frecuentes
+
+¿Necesito experiencia para usar Primer Currículum?
+
+No. Está hecha para el primer empleo y para un currículum sin experiencia formal. Puedes incluir cursos, proyectos y actividades que ya hiciste.
+
+¿La aplicación es gratuita?
+
+Sí. Es gratuita, con anuncios, y sin compras dentro de la aplicación.
+
+¿Necesito crear una cuenta?
+
+No. No hay registro ni inicio de sesión para crear tu currículum.
+
+¿Dónde quedan los datos de mi currículum?
+
+Solo en tu celular. Nada del contenido de tu hoja de vida se envía a un servidor propio; el PDF solo se comparte con quien tú elijas.
+
+## Primeiro Currículo (pt-AO) — página da aplicação
+
+Source: https://dnschuelter.github.io/pt-ao/apps/primeiro-curriculo.html
+
+Primeiro Currículo: currículo para o primeiro emprego em PDF — Northloop Apps
+
+Android
+
+Primeiro Currículo
+
+by Northloop Apps
+
+Aplicação Android para quem procura o primeiro emprego: fluxo guiado em etapas, com ajuda e exemplos, para preparar a candidatura e gerar um PDF, pensado para caber numa página, directamente no telemóvel.
+
+Sem registo e sem início de sessão.
+
+Dados do currículo guardados somente no seu telemóvel.
+
+Modelos de conteúdo por função e lista de verificação de qualidade.
+
+Texto de apresentação pronto para WhatsApp ou e-mail.
+
+PDF pronto para partilhar com quem escolher.
+
+Gratuito, com anúncios. Sem compras dentro da aplicação.
+
+Descarregar no Google Play
+
+Política de Privacidade
+
+Suporte da aplicação
+
+Perguntas frequentes
+
+Preciso de experiência para usar o Primeiro Currículo?
+
+Não. A aplicação foi feita para o primeiro emprego e para currículo sem experiência formal. Pode incluir cursos, projectos e actividades que já fez.
+
+A aplicação é gratuita?
+
+Sim. É gratuita, com anúncios, e sem compras dentro da aplicação.
+
+Preciso de criar conta?
+
+Não. Não há registo nem início de sessão para preparar o currículo.
+
+Onde ficam os dados do meu currículo?
+
+Somente no seu telemóvel. Nada do conteúdo do currículo é enviado para um servidor próprio; o PDF só é partilhado com quem escolher.
+
+## First Resume (en) — app page
+
+Source: https://dnschuelter.github.io/en/apps/first-resume.html
+
+First Resume: first-job resume in PDF — Northloop Apps
+
+Android
+
+First Resume
+
+by Northloop Apps
+
+An Android app for first-time job seekers: a guided, step-by-step flow with help and examples to build your resume and create a PDF, designed to fit on one page, right on your phone.
+
+No sign-up and no login.
+
+Resume data stored only on your phone.
+
+Content templates by job type and a quality checklist.
+
+Intro message ready for WhatsApp or email.
+
+PDF ready to share with whoever you choose.
+
+Free, with ads. No in-app purchases.
+
+Get it on Google Play
+
+Privacy Policy
+
+App support
+
+Frequently asked questions
+
+Do I need experience to use First Resume?
+
+No. It is made for your first job and for a resume with no formal experience. You can include courses, projects, and activities you have already done.
+
+Is the app free?
+
+Yes. It is free, with ads, and has no in-app purchases.
+
+Do I need to create an account?
+
+No. There is no sign-up or login to build your resume.
+
+Where is my resume data stored?
+
+Only on your phone. Nothing from your resume is sent to our own server; the PDF is shared only with whoever you choose.
+
+## CV Pertamaku (id) — halaman aplikasi
+
+Source: https://dnschuelter.github.io/id/apps/cv-pertama.html
+
+CV Pertama: CV kerja pertama dalam PDF — Northloop Apps
+
+Android
+
+CV Pertama
+
+by Northloop Apps
+
+Aplikasi Android untuk pencari kerja pertama: alur terpandu langkah demi langkah, dengan bantuan dan contoh, untuk membuat CV Anda dan menghasilkan PDF, dirancang agar muat dalam satu halaman, langsung di ponsel Anda.
+
+Tanpa daftar dan tanpa masuk akun.
+
+Data CV hanya disimpan di ponsel Anda.
+
+Templat isi berdasarkan jenis pekerjaan dan daftar periksa kualitas.
+
+Teks perkenalan siap untuk WhatsApp atau email.
+
+PDF siap dibagikan kepada siapa pun yang Anda pilih.
+
+Gratis, dengan iklan. Tanpa pembelian dalam aplikasi.
+
+Unduh di Google Play
+
+Kebijakan Privasi
+
+Dukungan aplikasi
+
+Pertanyaan yang sering diajukan
+
+Apakah saya perlu pengalaman untuk menggunakan CV Pertama?
+
+Tidak. Aplikasi ini dibuat untuk pekerjaan pertama dan untuk CV tanpa pengalaman formal. Anda dapat mencantumkan kursus, proyek, dan kegiatan yang pernah Anda lakukan.
+
+Apakah aplikasinya gratis?
+
+Ya. Gratis, dengan iklan, dan tanpa pembelian dalam aplikasi.
+
+Apakah saya perlu membuat akun?
+
+Tidak. Tidak ada pendaftaran atau masuk akun untuk membuat CV Anda.
+
+Di mana data CV saya disimpan?
+
+Hanya di ponsel Anda. Isi CV Anda tidak dikirim ke server kami; PDF hanya dibagikan kepada pihak yang Anda pilih.
+
+## Northloop Apps (en) — home
+
+Source: https://dnschuelter.github.io/en/
+
+Northloop Apps — Simple apps for everyday progress
+
+Simple apps for everyday progress
+
+Simple apps,
+
+built to move you forward.
+
+Northloop Apps builds direct, useful apps for everyday life, each with its own identity, under a single developer brand.
+
+Our apps
+
+Each app keeps its own name, icon, and purpose. Northloop Apps is the developer behind all of them.
+
+Android
+
+First Resume
+
+Build your first-job resume with step-by-step guidance and create the PDF right on your phone, with no sign-up.
+
+Meet the app
+
+Google Play
+
+Privacy
+
+## Support (en)
+
+Source: https://dnschuelter.github.io/en/support.html
+
+Support — Northloop Apps
+
+Northloop Apps support
+
+This is the official contact channel of Northloop Apps for support, questions, and personal-data requests for all of our apps.
+
+Email: northloopapps@gmail.com
+
+To speed up the reply, put the app name in the subject line. Examples:
+
+Support — First Resume
+
+Personal data — First Resume
+
+Do not send passwords or documents by email unless asked through this channel.
+
+## Privacy Policy (en)
+
+Source: https://dnschuelter.github.io/en/policy.html
+
+First Resume — Privacy Policy — Northloop Apps
+
+First Resume
+
+by Northloop Apps
+
+Privacy Policy
+
+Last updated: December 16, 2026.
+
+This policy explains what data the First Resume app, developed by Northloop Apps, processes, for what purposes, and how you can exercise your rights. Contact: northloopapps@gmail.com .
+
+Your resume data
+
+The data you enter to build your resume (name, contact details, experience, education, and other fields) is stored only on your phone . The app does not send that data to any server of ours or to third parties. The generated PDF is delivered only to the app or recipient you choose when you use the share feature.
+
+Ads (Google AdMob)
+
+The app shows ads through Google AdMob. To serve and measure ads, Google and its partners may collect and process data such as:
+
+Android advertising ID and other device identifiers;
+
+IP address and approximate location derived from it;
+
+ad interactions (views and clicks);
+
+device information and diagnostics (model, operating system, performance).
+
+That data is processed by Google under the Google Privacy Policy and AdMob rules. You can reset or delete your advertising ID in Android settings (Privacy > Ads).
+
+Consent
+
+In regions where the law requires consent or a choice for personalized ads (for example, the European Economic Area, the United Kingdom, or certain U.S. states), the app presents Google's consent form (UMP) before loading ads. Where your region requires it, you can review your choices under "Ad privacy" on the app's privacy policy screen.
+
+Crash reports (Firebase Crashlytics)
+
+The app uses Firebase Crashlytics to record crashes and unexpected closures. Reports may include phone model, system version, app version, technical crash logs, and installation identifiers. They are used only to diagnose and fix problems and do not contain your resume data.
+
+What the app does not do
+
+It does not sell personal data.
+
+It does not send resume content to servers.
+
+It does not require sign-up or login to use it.
+
+It has no in-app purchases.
+
+Your rights
+
+Under applicable data-protection laws, you may request access to, correction of, or deletion of personal data related to the app by writing to northloopapps@gmail.com with the subject "Personal data — First Resume". Resume data stored on your phone can be deleted at any time by deleting the resumes in the app or uninstalling it. For data processed by Google (AdMob and Crashlytics), Google's own channels and controls also apply.
+
+Changes to this policy
+
+This policy may be updated to reflect changes in the app or in the law. The date of the last update appears at the top of this page.
+
+Contact
+
+Questions about this policy, app support, or requests about your data: northloopapps@gmail.com .
+
+## Suporte (pt-BR)
+
+Source: https://dnschuelter.github.io/support.html
+
+Suporte — Northloop Apps
+
+Suporte Northloop Apps
+
+Este é o canal oficial de contato da Northloop Apps para suporte, dúvidas e solicitações sobre dados pessoais de todos os nossos aplicativos.
+
+E-mail: northloopapps@gmail.com
+
+Para agilizar, informe no assunto o nome do app. Exemplos:
+
+Suporte — Primeiro Currículo
+
+Dados pessoais — Primeiro Currículo
+
+Não envie senhas nem documentos por e-mail sem que sejam solicitados por este canal.
+
+## Política de Privacidade (pt-BR)
+
+Source: https://dnschuelter.github.io/policy.html
+
+Primeiro Currículo — Política de Privacidade — Northloop Apps
+
+Primeiro Currículo
+
+by Northloop Apps
+
+Política de Privacidade
+
+Última atualização: 16/12/2026.
+
+Esta política explica quais dados o aplicativo Primeiro Currículo, desenvolvido pela Northloop Apps, trata, para quais finalidades e como você pode exercer seus direitos. Contato: northloopapps@gmail.com .
+
+Dados do seu currículo
+
+Os dados que você digita para montar o currículo (nome, contato, experiências, formação e demais campos) ficam salvos somente no seu aparelho . O aplicativo não envia esses dados para servidor próprio nem para terceiros. O PDF gerado só é entregue ao aplicativo ou destinatário que você escolher ao usar a função de compartilhar.
+
+Anúncios (Google AdMob)
+
+O aplicativo exibe anúncios por meio do Google AdMob. Para exibir e medir anúncios, o Google e seus parceiros podem coletar e tratar dados como:
+
+identificador de publicidade do Android (Advertising ID) e outros identificadores do dispositivo;
+
+endereço IP e localização aproximada derivada dele;
+
+interações com anúncios (visualizações e cliques);
+
+informações do dispositivo e diagnósticos (modelo, sistema operacional, desempenho).
+
+Esses dados são tratados pelo Google conforme a Política de Privacidade do Google e as regras do AdMob. Você pode redefinir ou excluir o identificador de publicidade nas configurações do Android (Privacidade > Anúncios).
+
+Consentimento
+
+Nas regiões em que a lei exige consentimento para anúncios personalizados (por exemplo, Espaço Econômico Europeu e Reino Unido), o aplicativo apresenta o formulário de consentimento do Google (UMP) antes de carregar anúncios. Quando exigido na sua região, você pode rever suas escolhas na opção “Privacidade de anúncios”, dentro da tela de política de privacidade do aplicativo.
+
+Relatórios de falhas (Firebase Crashlytics)
+
+O aplicativo usa o Firebase Crashlytics para registrar falhas e travamentos. Os relatórios podem incluir modelo do aparelho, versão do sistema, versão do aplicativo, registros técnicos da falha e identificadores de instalação. Eles servem apenas para diagnosticar e corrigir problemas e não contêm os dados do seu currículo.
+
+O que o aplicativo não faz
+
+Não vende dados pessoais.
+
+Não envia o conteúdo do currículo para servidores.
+
+Não exige cadastro nem login para usar.
+
+Não realiza compras dentro do aplicativo.
+
+Seus direitos
+
+Nos termos da Lei Geral de Proteção de Dados (LGPD) e de outras leis aplicáveis, você pode solicitar acesso, correção ou exclusão de dados pessoais relacionados ao aplicativo escrevendo para northloopapps@gmail.com com o assunto “Dados pessoais — Primeiro Currículo”. Os dados do currículo salvos no aparelho podem ser apagados por você a qualquer momento, excluindo os currículos no aplicativo ou desinstalando o aplicativo. Para dados tratados pelo Google (AdMob e Crashlytics), valem também os canais e controles oferecidos pelo próprio Google.
+
+Alterações nesta política
+
+Esta política pode ser atualizada para refletir mudanças no aplicativo ou na legislação. A data da última atualização consta no início desta página.
+
+Contato
+
+Dúvidas sobre esta política, suporte ao aplicativo ou solicitações relacionadas aos seus dados: northloopapps@gmail.com .
