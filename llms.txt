@@ -1,12 +1,14 @@
 # Northloop Apps
 
-> Northloop Apps cria aplicativos simples para o progresso do dia a dia ("Simple apps for everyday progress"). Site oficial trilíngue: português (pt-BR) na raiz, espanhol neutro (es-419, América Latina) em /es/ e português adaptado para Angola, Moçambique e Cabo Verde (pt-AO) em /pt-ao/. Contato oficial único: northloopapps@gmail.com.
+> Northloop Apps cria aplicativos simples para o progresso do dia a dia ("Simple apps for everyday progress"). Site oficial multilíngue: português (pt-BR) na raiz, espanhol neutro (es-419, América Latina) em /es/, português adaptado para Angola, Moçambique e Cabo Verde (pt-AO) em /pt-ao/, inglês (en) em /en/ e indonésio (id) em /id/. Contato oficial único: northloopapps@gmail.com.
 
 ## Apps
 
 - [Primeiro Currículo](https://dnschuelter.github.io/apps/primeiro-curriculo.html): aplicativo Android gratuito, com anúncios e sem compras no app, para criar currículo para primeiro emprego e jovem aprendiz, mesmo sem experiência, e gerar o PDF no celular. Sem cadastro; os dados do currículo ficam somente no aparelho.
 - [Primer Currículum (es-419)](https://dnschuelter.github.io/es/apps/primer-curriculo.html): aplicación Android gratuita, con anuncios y sin compras en la aplicación, para crear tu currículum u hoja de vida para tu primer empleo, sin experiencia, y generar el PDF en tu celular. Sin registro; los datos quedan solo en el celular.
 - [Primeiro Currículo (pt-AO)](https://dnschuelter.github.io/pt-ao/apps/primeiro-curriculo.html): aplicação Android gratuita, com anúncios e sem compras na aplicação, para preparar o currículo para o primeiro emprego, mesmo sem experiência, e gerar o PDF no telemóvel. Sem registo; os dados ficam somente no telemóvel.
+- [First Resume (en)](https://dnschuelter.github.io/en/apps/first-resume.html): free Android app, with ads and no in-app purchases, to build a first-job resume with no experience and create the PDF on your phone. No sign-up; resume data stays only on the device.
+- [CV Pertama (id)](https://dnschuelter.github.io/id/apps/cv-pertama.html): aplikasi Android gratis, dengan iklan dan tanpa pembelian dalam aplikasi, untuk membuat CV pekerjaan pertama tanpa pengalaman dan menghasilkan PDF di ponsel. Tanpa daftar; data CV hanya tersimpan di perangkat.
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.primeirocurriculo
 
 ## Páginas principais por idioma
@@ -14,6 +16,8 @@
 - Português (pt-BR): [início](https://dnschuelter.github.io/), [app](https://dnschuelter.github.io/apps/primeiro-curriculo.html), [suporte](https://dnschuelter.github.io/support.html), [política de privacidade](https://dnschuelter.github.io/policy.html)
 - Español (es-419): [inicio](https://dnschuelter.github.io/es/), [aplicación](https://dnschuelter.github.io/es/apps/primer-curriculo.html), [soporte](https://dnschuelter.github.io/es/support.html), [política de privacidad](https://dnschuelter.github.io/es/policy.html)
 - Português África (pt-AO): [início](https://dnschuelter.github.io/pt-ao/), [aplicação](https://dnschuelter.github.io/pt-ao/apps/primeiro-curriculo.html), [suporte](https://dnschuelter.github.io/pt-ao/support.html), [política de privacidade](https://dnschuelter.github.io/pt-ao/policy.html)
+- English (en): [home](https://dnschuelter.github.io/en/), [app](https://dnschuelter.github.io/en/apps/first-resume.html), [support](https://dnschuelter.github.io/en/support.html), [privacy policy](https://dnschuelter.github.io/en/policy.html)
+- Bahasa Indonesia (id): [beranda](https://dnschuelter.github.io/id/), [aplikasi](https://dnschuelter.github.io/id/apps/cv-pertama.html), [dukungan](https://dnschuelter.github.io/id/support.html), [kebijakan privasi](https://dnschuelter.github.io/id/policy.html)
 
 ## Contato e política
 
@@ -21,4 +25,6 @@
 - Política de privacidade (pt-BR): https://dnschuelter.github.io/policy.html
 - Política de privacidad (es-419): https://dnschuelter.github.io/es/policy.html
 - Política de privacidade (pt-AO): https://dnschuelter.github.io/pt-ao/policy.html
+- Privacy Policy (en): https://dnschuelter.github.io/en/policy.html
+- Kebijakan Privasi (id): https://dnschuelter.github.io/id/policy.html
 - Sitemap: https://dnschuelter.github.io/sitemap.xml

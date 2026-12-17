@@ -1,3 +1,5 @@
+# Northloop Apps — site multilíngue: pt-BR (/), es-419 (/es/), pt-AO/MZ/CV (/pt-ao/),
+# en (/en/), id (/id/). Indexação liberada em todos os idiomas.
 User-agent: *
 Allow: /
 

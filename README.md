@@ -50,3 +50,22 @@ Contato oficial: northloopapps@gmail.com
   Twitter Card e JSON-LD (Organization nas homes; MobileApplication + FAQPage
   nas páginas do app, com FAQ visível; BreadcrumbList nas subpáginas).
 - `app-ads.txt` continua sem cópia nesta pasta e intocável na publicação.
+
+## Lote único final EN + ID (preparado localmente em 2026-12-16, NÃO publicado)
+
+- `/en/` — inglês (en): hub, `apps/first-resume.html`, `support.html`,
+  `policy.html` (política traduzida; consentimento cita EEE/Reino Unido e
+  estados dos EUA).
+- `/id/` — indonésio (id): hub, `apps/cv-pertama.html`, `support.html`,
+  `policy.html`.
+- Seletor PT | ES | PT-AO | EN | ID e hreflang (pt-BR, es-419,
+  pt-AO/pt-MZ/pt-CV, en, id, x-default) em todas as 20 páginas; `404.html`
+  com linhas en/id; `sitemap.xml` com 20 URLs e alternates; `robots.txt` e
+  `llms.txt` atualizados.
+- JSON-LD nas páginas novas: Organization (hubs, suporte, política),
+  MobileApplication gratuito com link do Play + FAQPage + BreadcrumbList
+  (páginas do app), BreadcrumbList (suporte/política).
+- `app-ads.txt`: existe cópia local nesta pasta (diverge da nota do lote 2);
+  NÃO foi alterada neste lote (md5 `9490d1315f0858717d44a33add3cc99b` antes e
+  depois). Na publicação, o da raiz remota continua intocável.
+- Publicação: pendente de aprovação única do lote (site + fichas + release).
