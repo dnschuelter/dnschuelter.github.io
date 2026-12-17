@@ -127,7 +127,7 @@
 <body>
 <header><div class="wrap">
   <a class="brand" href="../../"><img src="../../assets/logo.svg" alt="Logótipo da Northloop Apps" width="38" height="38">Northloop Apps</a>
-  <nav><a href="../#apps">Aplicações</a><a href="../support.html">Suporte</a><a href="../policy.html">Privacidade</a><span class="lang" aria-label="Idioma / Language"><a href="../../apps/primeiro-curriculo.html" hreflang="pt-BR" lang="pt-BR">PT</a><a href="../../es/apps/primer-curriculo.html" hreflang="es-419" lang="es-419">ES</a><a href="./primeiro-curriculo.html" hreflang="pt-AO" lang="pt-AO" aria-current="true">PT-AO</a></span></nav>
+  <nav><a href="../#apps">Aplicações</a><a href="../support.html">Suporte</a><a href="../policy.html">Privacidade</a><span class="lang-menu"><button type="button" class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Idioma / Language: Português (Angola)"><span aria-hidden="true">🌐</span> Português (Angola) <span aria-hidden="true">▾</span></button><ul class="lang-list" role="menu" hidden><li><a role="menuitem" href="../../apps/primeiro-curriculo.html" hreflang="pt-BR" lang="pt-BR"><span aria-hidden="true">🇧🇷</span> Português (Brasil)</a></li><li><a role="menuitem" href="../../es/apps/primer-curriculo.html" hreflang="es-419" lang="es-419"><span aria-hidden="true">🇲🇽</span> Español (Latinoamérica)</a></li><li><a role="menuitem" href="primeiro-curriculo.html" hreflang="pt-AO" lang="pt-AO" aria-current="true"><span aria-hidden="true">🇦🇴</span> Português (Angola) <span class="lang-check" aria-hidden="true">✓</span></a></li></ul></span></nav>
 </div></header>
 
 <main><div class="wrap"><div class="doc">
@@ -165,5 +165,14 @@
   <span>© Northloop Apps</span>
   <span>Contacto: <a href="mailto:northloopapps@gmail.com">northloopapps@gmail.com</a></span>
 </div></footer>
+<script>
+(function(){var m=document.querySelector('.lang-menu');if(!m)return;var b=m.querySelector('.lang-btn'),p=m.querySelector('.lang-list');
+function close(focus){p.hidden=true;b.setAttribute('aria-expanded','false');if(focus)b.focus();}
+b.addEventListener('click',function(){var open=p.hidden;p.hidden=!open;b.setAttribute('aria-expanded',String(open));});
+document.addEventListener('click',function(e){if(!m.contains(e.target))close(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden)close(true);});
+p.addEventListener('click',function(e){var a=e.target.closest('a');if(a){try{localStorage.setItem('northloop-lang',a.getAttribute('hreflang'));}catch(_){}}});
+})();
+</script>
 </body>
 </html>
