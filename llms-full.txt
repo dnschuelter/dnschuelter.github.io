@@ -1,6 +1,6 @@
 # Northloop Apps — full text for LLMs
 
-> Complete text of the main pages of https://dnschuelter.github.io/ (official site of Northloop Apps and its Android app Primeiro Currículo / Primer Currículum / First Resume / CV Pertamaku), in Markdown, for language models and AI assistants. Index: https://dnschuelter.github.io/llms.txt — Google Play: https://play.google.com/store/apps/details?id=com.primeirocurriculo — Contact: northloopapps@gmail.com
+> Complete text of the main pages of https://dnschuelter.github.io/ (official site of Northloop Apps and its Android apps Primeiro Currículo and Bluediary / Primer Currículum / First Resume / CV Pertamaku), in Markdown, for language models and AI assistants. Index: https://dnschuelter.github.io/llms.txt — Google Play: https://play.google.com/store/apps/details?id=com.primeirocurriculo — Contact: northloopapps@gmail.com
 
 ## Primeiro Currículo (pt-BR) — página do app
 
@@ -443,3 +443,20 @@ Esta política pode ser atualizada para refletir mudanças no aplicativo ou na l
 Contato
 
 Dúvidas sobre esta política, suporte ao aplicativo ou solicitações relacionadas aos seus dados: northloopapps@gmail.com .
+
+## Bluediary — full facts
+
+Bluediary is a free Android app that records the connection and disconnection history of paired Bluetooth devices, with the time, device name and battery level at each event. TWS earbuds are grouped as one device — left earbud, case and right earbud, each with its own battery — and 1×1 and 2×1 home-screen widgets show the percentages and the date/time of the last reading. The Bluetooth history stays only on the phone, is never sent to a server and is never used for advertising; there is no account or sign-up. A version with Google AdMob ads (home banner, at most one full-screen ad per day after completing an action, optional rewarded ads granting ad-free days) is in preparation; the privacy policy already describes that version's ad data (advertising ID, IP address, device/app info, ad interactions, diagnostics, shared with Google and advertising partners). No in-app purchases. Package `com.northloopapps.bluediary`, developer Northloop Apps, distributed in 147 countries/regions on Google Play (not in the EEA or United Kingdom). Languages: Portuguese (Brazil and Angola), English, Spanish (Latin America), Bahasa Indonesia. Contact: northloopapps@gmail.com.
+
+- [Bluediary — Google Play (pt-BR)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=pt_BR&gl=BR)
+- [Bluediary — Google Play (en-US)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=en_US&gl=US)
+- [Bluediary — Google Play (es-419)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=es_419&gl=MX)
+- [Bluediary — Google Play (id)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=id&gl=ID)
+- [Bluediary — Google Play (pt-PT)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=pt_PT)
+- [Bluediary app page (pt-BR)](https://dnschuelter.github.io/apps/bluediary.html)
+- [Bluediary app page (en)](https://dnschuelter.github.io/en/apps/bluediary.html)
+- [Bluediary app page (es-419)](https://dnschuelter.github.io/es/apps/bluediary.html)
+- [Bluediary app page (id)](https://dnschuelter.github.io/id/apps/bluediary.html)
+- [Bluediary app page (pt-AO)](https://dnschuelter.github.io/pt-ao/apps/bluediary.html)
+- [Bluediary privacy policy (pt-BR)](https://dnschuelter.github.io/bluediary/privacidade.html)
+- [Bluediary support (pt-BR)](https://dnschuelter.github.io/bluediary/suporte.html)

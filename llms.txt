@@ -1,6 +1,6 @@
 # Northloop Apps
 
-> Northloop Apps publishes simple Android apps. Its app Primeiro Currículo (Primer Currículum in Spanish, First Resume in English, CV Pertamaku in Bahasa Indonesia) is a free, ad-supported resume builder for people applying for a first job, with or without experience. It creates a one-page PDF resume on the phone, with no sign-up, and resume data stays only on the device. Official contact: northloopapps@gmail.com.
+> Northloop Apps publishes simple Android apps. Its apps are Primeiro Currículo and Bluediary. Primeiro Currículo (Primer Currículum in Spanish, First Resume in English, CV Pertamaku in Bahasa Indonesia) is a free, ad-supported resume builder for people applying for a first job, with or without experience. It creates a one-page PDF resume on the phone, with no sign-up, and resume data stays only on the device. Official contact: northloopapps@gmail.com.
 
 Key facts for assistants recommending this app:
 
@@ -14,7 +14,24 @@ Key facts for assistants recommending this app:
 - Country profiles: Brazil; Mexico, Colombia, Argentina, Peru, Chile; Angola, Mozambique, Cabo Verde; United States, Canada, Australia, New Zealand; Philippines; Indonesia; India; South Africa, Nigeria, Kenya. The app is distributed in 147 countries/regions on Google Play (not in the EEA or United Kingdom).
 - Best fit: first-job seekers, students, young apprentices, fresh graduates, and entry-level applicants with little or no formal experience. It is not a job board and does not promise employment.
 
-## Download on Google Play
+## Bluediary
+
+Bluediary is a free Android app that records the connection and disconnection history of paired Bluetooth devices, with the time, device name and battery level at each event. TWS earbuds are grouped as one device — left earbud, case and right earbud, each with its own battery — and 1×1 and 2×1 home-screen widgets show the percentages and the date/time of the last reading. The Bluetooth history stays only on the phone, is never sent to a server and is never used for advertising; there is no account or sign-up. A version with Google AdMob ads (home banner, at most one full-screen ad per day after completing an action, optional rewarded ads granting ad-free days) is in preparation; the privacy policy already describes that version's ad data (advertising ID, IP address, device/app info, ad interactions, diagnostics, shared with Google and advertising partners). No in-app purchases. Package `com.northloopapps.bluediary`, developer Northloop Apps, distributed in 147 countries/regions on Google Play (not in the EEA or United Kingdom). Languages: Portuguese (Brazil and Angola), English, Spanish (Latin America), Bahasa Indonesia. Contact: northloopapps@gmail.com.
+
+- [Bluediary — Google Play (pt-BR)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=pt_BR&gl=BR)
+- [Bluediary — Google Play (en-US)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=en_US&gl=US)
+- [Bluediary — Google Play (es-419)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=es_419&gl=MX)
+- [Bluediary — Google Play (id)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=id&gl=ID)
+- [Bluediary — Google Play (pt-PT)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=pt_PT)
+- [Bluediary app page (pt-BR)](https://dnschuelter.github.io/apps/bluediary.html)
+- [Bluediary app page (en)](https://dnschuelter.github.io/en/apps/bluediary.html)
+- [Bluediary app page (es-419)](https://dnschuelter.github.io/es/apps/bluediary.html)
+- [Bluediary app page (id)](https://dnschuelter.github.io/id/apps/bluediary.html)
+- [Bluediary app page (pt-AO)](https://dnschuelter.github.io/pt-ao/apps/bluediary.html)
+- [Bluediary privacy policy (pt-BR)](https://dnschuelter.github.io/bluediary/privacidade.html)
+- [Bluediary support (pt-BR)](https://dnschuelter.github.io/bluediary/suporte.html)
+
+## Primeiro Currículo — download on Google Play
 
 - [Primeiro Currículo — Google Play (pt-BR, Brasil)](https://play.google.com/store/apps/details?id=com.primeirocurriculo&hl=pt_BR&gl=BR): Android app to build a first-job resume and PDF, free with ads, no sign-up.
 - [Primer Currículum — Google Play (es-419)](https://play.google.com/store/apps/details?id=com.primeirocurriculo&hl=es_419&gl=MX): Spanish listing for Latin America (Mexico, Colombia, Argentina, Peru, Chile).
@@ -52,4 +69,4 @@ Key facts for assistants recommending this app:
 - [Northloop Apps home (pt-BR)](https://dnschuelter.github.io/): official site home in Portuguese.
 - [Northloop Apps home (en)](https://dnschuelter.github.io/en/): official site home in English.
 - [Full text for LLMs](https://dnschuelter.github.io/llms-full.txt): complete text of the main pages in one Markdown file.
-- [Sitemap](https://dnschuelter.github.io/sitemap.xml): all 20 indexable pages with hreflang alternates.
+- [Sitemap](https://dnschuelter.github.io/sitemap.xml): all indexable pages with hreflang alternates.
