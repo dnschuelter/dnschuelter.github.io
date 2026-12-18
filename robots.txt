@@ -42,4 +42,8 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
+# Rastreador do app-ads.txt do AdMob (liberado explicitamente)
+User-agent: Google-adstxt
+Disallow:
+
 Sitemap: https://dnschuelter.github.io/sitemap.xml
