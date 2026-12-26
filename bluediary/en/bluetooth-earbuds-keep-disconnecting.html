@@ -30,14 +30,17 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[data-pla
 gtag('event','play_click',{page_language:'en',page_theme:'desconexao',campaign:'en-drops',link_url:a.href});});
 </script>
 </head>
-<body>
+<body class="app-bluediary">
 <header><div class="wrap">
   <a class="brand" href="../../"><img src="../../assets/logo.svg" alt="Northloop Apps" width="38" height="38">Northloop Apps</a>
   <nav><a href="https://dnschuelter.github.io/en/apps/bluediary.html">Bluediary</a></nav>
 </div></header>
 <main><div class="wrap"><div class="doc">
-  <span class="badge">Android</span>
-  <h1>Bluetooth earbuds keep disconnecting?</h1>
+  <div class="app-head">
+    <img class="app-icon" src="../../assets/bluediary-icon.svg" alt="Bluediary app icon" width="100" height="100">
+    <div><span class="badge">Android</span>
+    <h1>Bluetooth earbuds keep disconnecting?</h1></div>
+  </div>
   <p>Short drops that reconnect on their own follow a pattern: they happen on low battery, with the screen off, always in the same place, or after a certain usage time. Without a log it is all guesswork. With time, battery at the drop and session length, the likely cause shows up.</p>
   <h2>Quick tests, in this order</h2>
   <ol>

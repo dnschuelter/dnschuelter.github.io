@@ -30,14 +30,17 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[data-pla
 gtag('event','play_click',{page_language:'es',page_theme:'desconexao',campaign:'es-desconexion',link_url:a.href});});
 </script>
 </head>
-<body>
+<body class="app-bluediary">
 <header><div class="wrap">
   <a class="brand" href="../../"><img src="../../assets/logo.svg" alt="Northloop Apps" width="38" height="38">Northloop Apps</a>
   <nav><a href="https://dnschuelter.github.io/es/apps/bluediary.html">Bluediary</a></nav>
 </div></header>
 <main><div class="wrap"><div class="doc">
-  <span class="badge">Android</span>
-  <h1>¿Audífonos Bluetooth se desconectan a cada rato?</h1>
+  <div class="app-head">
+    <img class="app-icon" src="../../assets/bluediary-icon.svg" alt="Icono de la aplicación Bluediary" width="100" height="100">
+    <div><span class="badge">Android</span>
+    <h1>¿Audífonos Bluetooth se desconectan a cada rato?</h1></div>
+  </div>
   <p>La caída corta que vuelve sola en segundos tiene patrón: pasa con batería baja, con la pantalla apagada, siempre en el mismo lugar o tras cierto tiempo de uso. Sin registro, todo es impresión. Con hora, batería al momento de la caída y duración de la sesión, la causa probable aparece.</p>
   <h2>Pruebas rápidas, en este orden</h2>
   <ol>

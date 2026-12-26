@@ -45,3 +45,36 @@ body.app-primeiro-curriculo .links a[href*="play.google.com"]:hover{background:#
 body.app-primeiro-curriculo .lang-list a[aria-current="true"]{background:#F4F8FE}
 body.app-primeiro-curriculo .lang-check{color:#1E6FDB}
 @media(max-width:640px){body.app-primeiro-curriculo .app-icon{width:72px;height:72px}body.app-primeiro-curriculo .app-head{gap:14px}body.app-primeiro-curriculo .app-head h1{font-size:1.7rem}}
+/* Página inicial + Bluediary: identidade B com fundo branco (2026-12-26) — escopado, topo/hero Northloop intactos */
+body.home{background:#fff}
+body.home .card-app{background:#fff;box-shadow:inset 0 6px 0 #488AFF}
+body.home .card-bluediary{border-color:#DCE6F2;box-shadow:inset 0 6px 0 #2E7CF6,inset 0 -3px 0 #35D07F}
+body.home .app-card-head{display:flex;align-items:center;gap:16px}
+body.home .app-card-icon{width:72px;height:72px;flex:none}
+body.home .card-primeiro-curriculo .app-card-icon{border-radius:50%}
+body.home .card-bluediary .app-card-icon{border-radius:22%}
+body.home .app-card-head h3{margin-top:6px}
+body.home .card-primeiro-curriculo{border-color:#D9E4F2}
+body.home .card-primeiro-curriculo h3{color:#102A43}
+body.home .card-primeiro-curriculo p{color:#52677D}
+body.home .card-primeiro-curriculo .badge{background:#F4F8FE;color:#1E6FDB;border:1px solid #D9E4F2}
+body.home .card-primeiro-curriculo .links a{color:#1E6FDB}
+body.home .card-bluediary h3{color:#0B0F14}
+body.home .card-bluediary p{color:#52677D}
+body.home .card-bluediary .badge{background:#F4F8FF;color:#1B66D9;border:1px solid #DCE6F2}
+body.home .card-bluediary .links a{color:#1B66D9}
+body.app-bluediary{background:#fff;color:#10233F}
+body.app-bluediary a{color:#1B66D9}
+body.app-bluediary .doc{background:#fff;border-color:#DCE6F2;border-top:6px solid #2E7CF6;box-shadow:inset 0 -3px 0 #35D07F;padding-bottom:34px}
+body.app-bluediary h1,body.app-bluediary h2{color:#0B0F14}
+body.app-bluediary .sub,body.app-bluediary footer{color:#52677D}
+body.app-bluediary .badge{background:#F4F8FF;color:#1B66D9;border:1px solid #DCE6F2}
+body.app-bluediary .app-head{display:flex;align-items:center;gap:20px;margin-bottom:18px}
+body.app-bluediary .app-icon{width:96px;height:96px;flex:none;border-radius:22%}
+body.app-bluediary .app-head h1{margin:8px 0 0;font-size:2.2rem;line-height:1.15}
+body.app-bluediary .app-head p{margin:4px 0 0;color:#52677D}
+body.app-bluediary .links a[href*="play.google.com"]{background:#2E7CF6;color:#fff;padding:12px 20px;border-radius:12px}
+body.app-bluediary .links a[href*="play.google.com"]:hover{background:#1B66D9;text-decoration:none}
+body.app-bluediary .lang-list a[aria-current="true"]{background:#F4F8FF}
+body.app-bluediary .lang-check{color:#1B66D9}
+@media(max-width:640px){body.home .app-card-icon{width:60px;height:60px}body.app-bluediary .app-icon{width:72px;height:72px}body.app-bluediary .app-head{gap:14px}body.app-bluediary .app-head h1{font-size:1.6rem}}
