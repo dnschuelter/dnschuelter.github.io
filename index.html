@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Northloop Apps — Aplicativos simples para o dia a dia</title>
-<meta name="description" content="Northloop Apps cria aplicativos simples para o progresso do dia a dia. Conheça o Primeiro Currículo, app de currículo para primeiro emprego em PDF.">
+<meta name="description" content="Northloop Apps: Primeiro Currículo, currículo para primeiro emprego em PDF, e Bluediary, histórico Bluetooth com bateria. Apps simples, sem cadastro.">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32x32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="assets/favicon-16x16.png" type="image/png" sizes="16x16">
@@ -26,7 +26,7 @@
 <meta property="og:site_name" content="Northloop Apps">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Northloop Apps — Aplicativos simples para o dia a dia">
-<meta property="og:description" content="Northloop Apps cria aplicativos simples para o progresso do dia a dia. Conheça o Primeiro Currículo, app de currículo para primeiro emprego em PDF.">
+<meta property="og:description" content="Northloop Apps: Primeiro Currículo, currículo para primeiro emprego em PDF, e Bluediary, histórico Bluetooth com bateria. Apps simples, sem cadastro.">
 <meta property="og:url" content="https://dnschuelter.github.io/">
 <meta property="og:image" content="https://dnschuelter.github.io/assets/og-image.png">
 <meta property="og:image:type" content="image/png">
@@ -35,7 +35,7 @@
 <meta property="og:image:alt" content="Northloop Apps — Primeiro Currículo">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Northloop Apps — Aplicativos simples para o dia a dia">
-<meta name="twitter:description" content="Northloop Apps cria aplicativos simples para o progresso do dia a dia. Conheça o Primeiro Currículo, app de currículo para primeiro emprego em PDF.">
+<meta name="twitter:description" content="Northloop Apps: Primeiro Currículo, currículo para primeiro emprego em PDF, e Bluediary, histórico Bluetooth com bateria. Apps simples, sem cadastro.">
 <meta name="twitter:image" content="https://dnschuelter.github.io/assets/og-image.png">
 <script type="application/ld+json">
 {
@@ -46,14 +46,33 @@
       "@id": "https://dnschuelter.github.io/#organization",
       "name": "Northloop Apps",
       "url": "https://dnschuelter.github.io/",
-      "logo": "https://dnschuelter.github.io/assets/logo.svg",
+      "logo": "https://dnschuelter.github.io/assets/icon-512.png",
       "email": "northloopapps@gmail.com",
-      "slogan": "Simple apps for everyday progress"
+      "slogan": "Simple apps for everyday progress",
+      "sameAs": [
+        "https://www.youtube.com/channel/UC1Mn8kH6EXCxq0kn5ka9QZA"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://dnschuelter.github.io/#website",
+      "url": "https://dnschuelter.github.io/",
+      "name": "Northloop Apps",
+      "publisher": {
+        "@id": "https://dnschuelter.github.io/#organization"
+      },
+      "inLanguage": "pt-BR"
     }
   ]
 }
 </script>
 <meta name="google-site-verification" content="TqIJ7Ut0st6vOC9Si5tyUV1YoHn7nUoUtFSg0tO2-Kg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MMFHMRNTY9"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-MMFHMRNTY9');
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-play]');if(a){gtag('event','play_click',{page_language:'pt',page_theme:'home',campaign:'pt-home',app_name:a.dataset.app||'',link_url:a.href});return;}var g=e.target.closest('a[data-guide]');if(g){gtag('event','guide_click',{page_language:'pt',page_theme:'home',campaign:'pt-home',link_url:g.href});return;}var y=e.target.closest('a[data-youtube]');if(y){gtag('event','youtube_click',{page_language:'pt',page_theme:'home',campaign:'pt-home',link_url:y.href});}});
+</script>
 </head>
 <body class="home">
 <header><div class="wrap">
@@ -78,7 +97,7 @@
       <p>Monte seu primeiro currículo com ajuda passo a passo e gere o PDF direto no aparelho, sem cadastro.</p>
       <div class="links">
         <a href="apps/primeiro-curriculo.html">Conhecer o app</a>
-        <a href="https://play.google.com/store/apps/details?id=com.primeirocurriculo">Google Play</a>
+        <a data-play data-app="primeiro-curriculo" href="https://play.google.com/store/apps/details?id=com.primeirocurriculo&referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Dpt-home-primeiro-curriculo">Google Play</a>
         <a href="policy.html">Privacidade</a>
       </div>
     </article>
@@ -90,7 +109,7 @@
       <p>Histórico de conexão e desconexão Bluetooth com horário, nome e bateria — incluindo esquerdo, caixinha e direito de fones TWS.</p>
       <div class="links">
         <a href="apps/bluediary.html">Conhecer o app</a>
-        <a href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary">Google Play</a>
+        <a data-play data-app="bluediary" href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Dpt-home-bluediary">Google Play</a>
         <a href="/bluediary/privacidade.html">Privacidade</a>
       </div>
     </article>

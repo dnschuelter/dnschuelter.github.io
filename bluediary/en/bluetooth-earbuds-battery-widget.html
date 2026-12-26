@@ -20,14 +20,17 @@
 <meta property="og:title" content="Bluetooth earbuds battery widget: left, case and right">
 <meta property="og:description" content="See your Bluetooth earbuds battery on the home screen, with left, case and right separated, history and low battery alerts. Meet Bluediary.">
 <meta property="og:url" content="https://dnschuelter.github.io/bluediary/en/bluetooth-earbuds-battery-widget.html">
-<meta property="og:image" content="https://dnschuelter.github.io/assets/og-image.png">
+<meta property="og:image" content="https://dnschuelter.github.io/assets/og-bluediary.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bluediary — Northloop Apps">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Does the widget drain much battery?", "acceptedAnswer": {"@type": "Answer", "text": "It should not. Bluediary reads what Android and the earbuds already provide and updates the widget when content changes, with no continuous scanning."}}, {"@type": "Question", "name": "Does it work with any earbuds?", "acceptedAnswer": {"@type": "Answer", "text": "It works with paired Bluetooth devices; detail level depends on what each model reports. Compatible TWS earbuds show left, case and right separately."}}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MMFHMRNTY9"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-MMFHMRNTY9');
-document.addEventListener('click',function(e){var a=e.target.closest('a[data-play]');if(!a)return;
-gtag('event','play_click',{page_language:'en',page_theme:'widget',campaign:'en-widget',link_url:a.href});});
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-play]');if(a){gtag('event','play_click',{page_language:'en',page_theme:'widget',campaign:'en-widget',app_name:a.dataset.app||'',link_url:a.href});return;}var g=e.target.closest('a[data-guide]');if(g){gtag('event','guide_click',{page_language:'en',page_theme:'widget',campaign:'en-widget',link_url:g.href});return;}var y=e.target.closest('a[data-youtube]');if(y){gtag('event','youtube_click',{page_language:'en',page_theme:'widget',campaign:'en-widget',link_url:y.href});}});
 </script>
 </head>
 <body class="app-bluediary">
@@ -53,7 +56,7 @@ gtag('event','play_click',{page_language:'en',page_theme:'widget',campaign:'en-w
   <p>Bluediary has 1×1 and 2×1 widgets per device, with left, case and right grouped as one earbud set, each part&#x27;s percentage and the last reading time. Inside the app you get connection history, estimated time remaining, left × right balance and per-device low battery alerts. Free, no in-app purchases, history only on your phone.</p>
   <p>Honest limitation: not every earbud reports all three percentages to Android. When a model only exposes one number, the widget shows that number instead of inventing the others.</p>
   <div class="links">
-    <a data-play href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Den-widget">Get Bluediary on Google Play</a>
+    <a data-play data-app="bluediary" href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Den-widget">Get Bluediary on Google Play</a>
   </div>
   <section aria-labelledby="faq">
   <h2 id="faq">FAQ</h2>

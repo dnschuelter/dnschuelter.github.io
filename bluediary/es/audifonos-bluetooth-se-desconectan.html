@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>¿Audífonos Bluetooth se desconectan a cada rato? Descubre el patrón — Bluediary</title>
+<title>¿Audífonos Bluetooth se desconectan? Descubre el patrón — Bluediary</title>
 <meta name="description" content="Audífonos Bluetooth que se caen y vuelven: causas probables, pruebas rápidas y cómo registrar el patrón de desconexiones con hora y batería con Bluediary.">
 <link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0b1f3a">
@@ -20,14 +20,17 @@
 <meta property="og:title" content="¿Audífonos Bluetooth se desconectan a cada rato? Descubre el patrón">
 <meta property="og:description" content="Audífonos Bluetooth que se caen y vuelven: causas probables, pruebas rápidas y cómo registrar el patrón de desconexiones con hora y batería con Bluediary.">
 <meta property="og:url" content="https://dnschuelter.github.io/bluediary/es/audifonos-bluetooth-se-desconectan.html">
-<meta property="og:image" content="https://dnschuelter.github.io/assets/og-image.png">
+<meta property="og:image" content="https://dnschuelter.github.io/assets/og-bluediary.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bluediary — Northloop Apps">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es-419", "mainEntity": [{"@type": "Question", "name": "¿Caídas con pantalla apagada son defecto del audífono?", "acceptedAnswer": {"@type": "Answer", "text": "Casi siempre es ahorro de batería del celular o de los audífonos suspendiendo la conexión. Liberar la app del ahorro y probar de nuevo separa ambas hipótesis."}}, {"@type": "Question", "name": "¿Vale restablecer de fábrica?", "acceptedAnswer": {"@type": "Answer", "text": "Como último paso, después de batería, ahorro de energía y nuevo emparejamiento. Si el patrón sigue igual tras el restablecimiento, la sospecha pasa a ser hardware."}}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MMFHMRNTY9"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-MMFHMRNTY9');
-document.addEventListener('click',function(e){var a=e.target.closest('a[data-play]');if(!a)return;
-gtag('event','play_click',{page_language:'es',page_theme:'desconexao',campaign:'es-desconexion',link_url:a.href});});
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-play]');if(a){gtag('event','play_click',{page_language:'es',page_theme:'desconexao',campaign:'es-desconexion',app_name:a.dataset.app||'',link_url:a.href});return;}var g=e.target.closest('a[data-guide]');if(g){gtag('event','guide_click',{page_language:'es',page_theme:'desconexao',campaign:'es-desconexion',link_url:g.href});return;}var y=e.target.closest('a[data-youtube]');if(y){gtag('event','youtube_click',{page_language:'es',page_theme:'desconexao',campaign:'es-desconexion',link_url:y.href});}});
 </script>
 </head>
 <body class="app-bluediary">
@@ -54,7 +57,7 @@ gtag('event','play_click',{page_language:'es',page_theme:'desconexao',campaign:'
   <p>Bluediary registra cada conexión y desconexión con hora, nombre y batería, y resume los últimos 7 días: conexiones, caídas cortas, duración media de la sesión y el patrón probable cuando la mayoría de las caídas comparte batería baja o pantalla apagada. Los Eventos recientes muestran la secuencia limpia, y el historial queda solo en tu celular.</p>
   <p>Limitación honesta: la app interpreta lo que Android registra. Señala causa probable por repetición; no repara hardware ni sustituye la garantía del fabricante.</p>
   <div class="links">
-    <a data-play href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Des-desconexion">Descargar Bluediary en Google Play</a>
+    <a data-play data-app="bluediary" href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Des-desconexion">Descargar Bluediary en Google Play</a>
   </div>
   <section aria-labelledby="faq">
   <h2 id="faq">FAQ</h2>

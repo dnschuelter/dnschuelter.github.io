@@ -20,14 +20,17 @@
 <meta property="og:title" content="Fone Bluetooth desconectando toda hora? Como descobrir o padrão">
 <meta property="og:description" content="Fone Bluetooth caindo e voltando: causas prováveis, testes rápidos e como registrar o padrão das desconexões com horário e bateria usando o Bluediary.">
 <meta property="og:url" content="https://dnschuelter.github.io/bluediary/fone-bluetooth-desconectando.html">
-<meta property="og:image" content="https://dnschuelter.github.io/assets/og-image.png">
+<meta property="og:image" content="https://dnschuelter.github.io/assets/og-bluediary.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bluediary — Northloop Apps">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt-BR", "mainEntity": [{"@type": "Question", "name": "Queda com tela desligada é defeito do fone?", "acceptedAnswer": {"@type": "Answer", "text": "Na maioria das vezes é economia de bateria do celular ou do fone suspendendo a conexão. Liberar o app da economia e testar de novo separa as duas hipóteses."}}, {"@type": "Question", "name": "Vale resetar o fone para padrão de fábrica?", "acceptedAnswer": {"@type": "Answer", "text": "Vale como último passo, depois de bateria, economia de energia e novo pareamento. Se o padrão continuar igual após o reset, a suspeita passa a ser hardware."}}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MMFHMRNTY9"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-MMFHMRNTY9');
-document.addEventListener('click',function(e){var a=e.target.closest('a[data-play]');if(!a)return;
-gtag('event','play_click',{page_language:'pt',page_theme:'desconexao',campaign:'ptbr-desconexao',link_url:a.href});});
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-play]');if(a){gtag('event','play_click',{page_language:'pt',page_theme:'desconexao',campaign:'ptbr-desconexao',app_name:a.dataset.app||'',link_url:a.href});return;}var g=e.target.closest('a[data-guide]');if(g){gtag('event','guide_click',{page_language:'pt',page_theme:'desconexao',campaign:'ptbr-desconexao',link_url:g.href});return;}var y=e.target.closest('a[data-youtube]');if(y){gtag('event','youtube_click',{page_language:'pt',page_theme:'desconexao',campaign:'ptbr-desconexao',link_url:y.href});}});
 </script>
 </head>
 <body class="app-bluediary">
@@ -54,7 +57,7 @@ gtag('event','play_click',{page_language:'pt',page_theme:'desconexao',campaign:'
   <p>O Bluediary registra cada conexão e desconexão com horário, nome e bateria, e resume os últimos 7 dias: conexões, quedas curtas, duração média da sessão e o padrão provável quando a maioria das quedas compartilha bateria baixa ou tela desligada. Os Eventos recentes mostram a sequência limpa, e o histórico fica só no seu celular.</p>
   <p>Limitação honesta: o app interpreta o que o Android registra. Ele aponta causa provável com base em repetição, não conserta hardware nem substitui a garantia do fabricante.</p>
   <div class="links">
-    <a data-play href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Dptbr-desconexao">Baixar o Bluediary no Google Play</a>
+    <a data-play data-app="bluediary" href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Dptbr-desconexao">Baixar o Bluediary no Google Play</a>
   </div>
   <section aria-labelledby="faq">
   <h2 id="faq">FAQ</h2>

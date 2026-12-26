@@ -20,14 +20,17 @@
 <meta property="og:title" content="Bluetooth earbuds keep disconnecting? Find the pattern">
 <meta property="og:description" content="Bluetooth earbuds dropping and reconnecting: likely causes, quick tests, and how to log the disconnection pattern with time and battery using Bluediary.">
 <meta property="og:url" content="https://dnschuelter.github.io/bluediary/en/bluetooth-earbuds-keep-disconnecting.html">
-<meta property="og:image" content="https://dnschuelter.github.io/assets/og-image.png">
+<meta property="og:image" content="https://dnschuelter.github.io/assets/og-bluediary.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bluediary — Northloop Apps">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Are drops with the screen off an earbud defect?", "acceptedAnswer": {"@type": "Answer", "text": "Most of the time it is battery saving on the phone or earbuds suspending the connection. Exempting the app from battery saving and retesting separates the two hypotheses."}}, {"@type": "Question", "name": "Is a factory reset worth it?", "acceptedAnswer": {"@type": "Answer", "text": "As a last step, after battery, power saving and re-pairing. If the pattern stays the same after reset, hardware becomes the suspect."}}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MMFHMRNTY9"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-MMFHMRNTY9');
-document.addEventListener('click',function(e){var a=e.target.closest('a[data-play]');if(!a)return;
-gtag('event','play_click',{page_language:'en',page_theme:'desconexao',campaign:'en-drops',link_url:a.href});});
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-play]');if(a){gtag('event','play_click',{page_language:'en',page_theme:'desconexao',campaign:'en-drops',app_name:a.dataset.app||'',link_url:a.href});return;}var g=e.target.closest('a[data-guide]');if(g){gtag('event','guide_click',{page_language:'en',page_theme:'desconexao',campaign:'en-drops',link_url:g.href});return;}var y=e.target.closest('a[data-youtube]');if(y){gtag('event','youtube_click',{page_language:'en',page_theme:'desconexao',campaign:'en-drops',link_url:y.href});}});
 </script>
 </head>
 <body class="app-bluediary">
@@ -54,7 +57,7 @@ gtag('event','play_click',{page_language:'en',page_theme:'desconexao',campaign:'
   <p>Bluediary records every connection and disconnection with time, name and battery, and summarizes the last 7 days: connections, short drops, average session length and the likely pattern when most drops share low battery or screen off. Recent events show the clean sequence, and history stays only on your phone.</p>
   <p>Honest limitation: the app interprets what Android records. It points to a likely cause based on repetition; it does not fix hardware or replace the manufacturer&#x27;s warranty.</p>
   <div class="links">
-    <a data-play href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Den-drops">Get Bluediary on Google Play</a>
+    <a data-play data-app="bluediary" href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Den-drops">Get Bluediary on Google Play</a>
   </div>
   <section aria-labelledby="faq">
   <h2 id="faq">FAQ</h2>

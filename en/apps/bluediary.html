@@ -8,7 +8,7 @@
 <link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
 <link rel="manifest" href="../../site.webmanifest">
 <meta name="theme-color" content="#0b1f3a">
-<link rel="stylesheet" href="../../assets/style.css?v=20261226b">
+<link rel="stylesheet" href="../../assets/style.css?v=20261226c">
 <link rel="canonical" href="https://dnschuelter.github.io/en/apps/bluediary.html">
 <link rel="alternate" hreflang="pt-BR" href="https://dnschuelter.github.io/apps/bluediary.html">
 <link rel="alternate" hreflang="es-419" href="https://dnschuelter.github.io/es/apps/bluediary.html">
@@ -25,7 +25,11 @@
 <meta property="og:title" content="Bluediary: Bluetooth history and battery — Northloop Apps">
 <meta property="og:description" content="See when your Bluetooth devices connect and disconnect, with time, name and battery. TWS left earbud, case and right earbud, 1×1 and 2×1 widgets. Free, no sign-up.">
 <meta property="og:url" content="https://dnschuelter.github.io/en/apps/bluediary.html">
-<meta property="og:image" content="https://dnschuelter.github.io/assets/og-image.png">
+<meta property="og:image" content="https://dnschuelter.github.io/assets/og-bluediary.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bluediary — Northloop Apps">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Bluediary: Bluetooth history and battery — Northloop Apps">
 <meta name="twitter:description" content="See when your Bluetooth devices connect and disconnect, with time, name and battery. TWS left earbud, case and right earbud, 1×1 and 2×1 widgets. Free, no sign-up.">
@@ -49,13 +53,25 @@
         "@id": "https://dnschuelter.github.io/#organization",
         "name": "Northloop Apps",
         "url": "https://dnschuelter.github.io/",
-        "email": "northloopapps@gmail.com"
+        "email": "northloopapps@gmail.com",
+        "logo": "https://dnschuelter.github.io/assets/icon-512.png",
+        "sameAs": [
+          "https://www.youtube.com/channel/UC1Mn8kH6EXCxq0kn5ka9QZA"
+        ]
       },
       "offers": {
         "@type": "Offer",
         "price": "0",
         "url": "https://play.google.com/store/apps/details?id=com.northloopapps.bluediary"
-      }
+      },
+      "screenshot": [
+        "https://dnschuelter.github.io/assets/screens/bd-en-1.jpg",
+        "https://dnschuelter.github.io/assets/screens/bd-en-2.jpg",
+        "https://dnschuelter.github.io/assets/screens/bd-en-3.jpg"
+      ],
+      "sameAs": [
+        "https://youtube.com/shorts/sH0PY8tM4Dc"
+      ]
     },
     {
       "@type": "FAQPage",
@@ -90,7 +106,7 @@
           "name": "Is the app free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, free with no in-app purchases. A version with ads is in preparation; the privacy policy describes how that version handles data."
+            "text": "Yes, free with no in-app purchases. The app shows Google AdMob ads; the privacy policy describes how ad data is handled."
           }
         }
       ]
@@ -102,8 +118,7 @@
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-MMFHMRNTY9');
-document.addEventListener('click',function(e){var a=e.target.closest('a[data-play]');if(!a)return;
-gtag('event','play_click',{page_language:'en',page_theme:'hub',campaign:'en-hub',link_url:a.href});});
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-play]');if(a){gtag('event','play_click',{page_language:'en',page_theme:'app',campaign:'en-app-bluediary',app_name:a.dataset.app||'',link_url:a.href});return;}var g=e.target.closest('a[data-guide]');if(g){gtag('event','guide_click',{page_language:'en',page_theme:'app',campaign:'en-app-bluediary',link_url:g.href});return;}var y=e.target.closest('a[data-youtube]');if(y){gtag('event','youtube_click',{page_language:'en',page_theme:'app',campaign:'en-app-bluediary',link_url:y.href});}});
 </script>
 </head>
 <body class="app-bluediary">
@@ -122,14 +137,23 @@ gtag('event','play_click',{page_language:'en',page_theme:'hub',campaign:'en-hub'
     <li>TWS earbuds grouped as one device: left, case and right, each with its own battery.</li>
     <li>1×1 and 2×1 widgets per device, with percentages and the date/time of the last reading.</li>
     <li>History stored only on your phone, with no account and no sign-up.</li>
-    <li>Free, with no in-app purchases; a version with ads is in preparation.</li>
+    <li>Free, with ads and no in-app purchases.</li>
   </ul>
   <p>Android, package com.northloopapps.bluediary, available in 147 countries/regions on Google Play (not in the EEA or United Kingdom). Contact: northloopapps@gmail.com.</p>
   <div class="links">
-    <a href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary">Get it on Google Play</a>
+    <a data-play data-app="bluediary" href="https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&referrer=utm_source%3Dsite%26utm_medium%3Dorganic%26utm_campaign%3Den-app-bluediary">Get it on Google Play</a>
     <a href="/bluediary/en/privacy.html">Privacy</a>
     <a href="/bluediary/en/support.html">App support</a>
   </div>
+    <section aria-labelledby="telas">
+  <h2 id="telas">See the app</h2>
+  <div class="screens"><img src="../../assets/screens/bd-en-1.jpg" alt="Bluediary screen on a phone: Bluetooth history and device battery (1/3)" width="270" height="480" loading="lazy"><img src="../../assets/screens/bd-en-2.jpg" alt="Bluediary screen on a phone: Bluetooth history and device battery (2/3)" width="270" height="480" loading="lazy"><img src="../../assets/screens/bd-en-3.jpg" alt="Bluediary screen on a phone: Bluetooth history and device battery (3/3)" width="270" height="480" loading="lazy"></div>
+  </section>
+  <section aria-labelledby="guias">
+  <h2 id="guias">Guides</h2>
+  <ul><li><a data-guide href="../../bluediary/en/bluetooth-earbuds-battery-widget.html">Bluetooth earbuds battery widget for your home screen</a></li><li><a data-guide href="../../bluediary/en/one-earbud-drains-faster.html">Does one earbud drain faster than the other?</a></li><li><a data-guide href="../../bluediary/en/bluetooth-earbuds-keep-disconnecting.html">Bluetooth earbuds keep disconnecting?</a></li></ul>
+  <p><a data-youtube href="https://youtube.com/shorts/sH0PY8tM4Dc">Short video of the app on YouTube</a> · <a data-youtube href="https://www.youtube.com/channel/UC1Mn8kH6EXCxq0kn5ka9QZA">Northloop Apps</a></p>
+  </section>
   <section aria-labelledby="faq">
   <h2 id="faq">Frequently asked questions</h2>
   <h3>What does Bluediary record?</h3>
@@ -139,7 +163,7 @@ gtag('event','play_click',{page_language:'en',page_theme:'hub',campaign:'en-hub'
   <h3>Where is my history stored?</h3>
   <p>Only on your phone. Your Bluetooth history is never sent to a server and never used for advertising.</p>
   <h3>Is the app free?</h3>
-  <p>Yes, free with no in-app purchases. A version with ads is in preparation; the privacy policy describes how that version handles data.</p>
+  <p>Yes, free with no in-app purchases. The app shows Google AdMob ads; the privacy policy describes how ad data is handled.</p>
   </section>
 </div></div></main>
 <footer><div class="wrap">

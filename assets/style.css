@@ -78,3 +78,6 @@ body.app-bluediary .links a[href*="play.google.com"]:hover{background:#1B66D9;te
 body.app-bluediary .lang-list a[aria-current="true"]{background:#F4F8FF}
 body.app-bluediary .lang-check{color:#1B66D9}
 @media(max-width:640px){body.home .app-card-icon{width:60px;height:60px}body.app-bluediary .app-icon{width:72px;height:72px}body.app-bluediary .app-head{gap:14px}body.app-bluediary .app-head h1{font-size:1.6rem}}
+/* SEO/IA A+B+C (2026-12-26): telas e breadcrumb visível */
+.screens{display:flex;gap:14px;flex-wrap:wrap}.screens img{width:270px;max-width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
+.breadcrumb{font-size:.92rem;color:var(--muted);margin-bottom:14px}.breadcrumb a{font-weight:600}
