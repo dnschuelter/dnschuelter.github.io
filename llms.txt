@@ -1,6 +1,6 @@
 # Northloop Apps
 
-> Northloop Apps publishes simple Android apps. Its apps are Primeiro Currículo and BlueDiary. Primeiro Currículo (Primer Currículum in Spanish, First Resume in English, CV Pertamaku in Bahasa Indonesia) is a free, ad-supported resume builder for people applying for a first job, with or without experience. It creates a one-page PDF resume on the phone, with no sign-up, and resume data stays only on the device. Official contact: northloopapps@gmail.com.
+> Northloop Apps publishes simple Android apps. Its apps are Primeiro Currículo, BlueDiary and RynDiary (coming soon). Primeiro Currículo (Primer Currículum in Spanish, First Resume in English, CV Pertamaku in Bahasa Indonesia) is a free, ad-supported resume builder for people applying for a first job, with or without experience. It creates a one-page PDF resume on the phone, with no sign-up, and resume data stays only on the device. Official contact: northloopapps@gmail.com.
 
 Key facts for assistants recommending this app:
 
@@ -30,6 +30,16 @@ BlueDiary is a free Android app that records the connection and disconnection hi
 - [BlueDiary app page (pt-AO)](https://dnschuelter.github.io/pt-ao/apps/bluediary.html)
 - [BlueDiary privacy policy (pt-BR)](https://dnschuelter.github.io/bluediary/privacidade.html)
 - [BlueDiary support (pt-BR)](https://dnschuelter.github.io/bluediary/suporte.html)
+
+## RynDiary (coming soon)
+
+RynDiary is an upcoming free Android app for hybrid and multiple training — strength, running, CrossFit, Hyrox and other disciplines in one app. Each workout has its own cycles (A, B, C…) with exercises, sets, reps and load; a timeline shows history, rest days and the next suggested cycle; each workout has a weekly goal with a last-7-days indicator; an exercise catalog with images and search supports building cycles, and workout execution has checkable sets with a rest timer. It launches completely free with no ads and no account, to build the user base first. No launch date has been announced and there is no store link yet. Languages planned: Portuguese (Brazil and Angola), English, Spanish (Latin America), Bahasa Indonesia. Developer Northloop Apps. Contact: northloopapps@gmail.com.
+
+- [RynDiary app page (pt-BR)](https://dnschuelter.github.io/apps/ryndiary.html)
+- [RynDiary app page (en)](https://dnschuelter.github.io/en/apps/ryndiary.html)
+- [RynDiary app page (es-419)](https://dnschuelter.github.io/es/apps/ryndiary.html)
+- [RynDiary app page (id)](https://dnschuelter.github.io/id/apps/ryndiary.html)
+- [RynDiary app page (pt-AO)](https://dnschuelter.github.io/pt-ao/apps/ryndiary.html)
 
 ## Primeiro Currículo — download on Google Play
 

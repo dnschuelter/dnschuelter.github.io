@@ -81,3 +81,18 @@ body.app-bluediary .lang-check{color:#1B66D9}
 /* SEO/IA A+B+C (2026-12-26): telas e breadcrumb visível */
 .screens{display:flex;gap:14px;flex-wrap:wrap}.screens img{width:270px;max-width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
 .breadcrumb{font-size:.92rem;color:var(--muted);margin-bottom:14px}.breadcrumb a{font-weight:600}
+
+body.home .card-ryndiary{border-color:#DCE6F2;box-shadow:inset 0 6px 0 #131951,inset 0 -3px 0 #35D07F}
+body.home .card-ryndiary .app-card-icon{border-radius:22%}
+body.home .card-ryndiary h3{color:#131951}
+body.home .card-ryndiary p{color:#52677D}
+body.home .card-ryndiary .badge{background:#EEF2FB;color:#131951;border:1px solid #DCE6F2}
+body.home .card-ryndiary .badge.soon{background:#e6fbf6;color:#0a7c66;border-color:#BDEBDD}
+body.home .card-ryndiary .links a{color:#1B66D9}
+body.app-ryndiary .badge{background:#EEF2FB;color:#131951;border:1px solid #DCE6F2}
+body.app-ryndiary .badge.soon{background:#e6fbf6;color:#0a7c66;border-color:#BDEBDD}
+body.app-ryndiary .app-icon{width:96px;height:96px;flex:none;border-radius:22%}
+body.app-ryndiary .app-head{display:flex;align-items:center;gap:20px;margin-bottom:18px}
+body.app-ryndiary .app-head h1{margin:8px 0 0;font-size:2.2rem;line-height:1.15}
+body.app-ryndiary .app-head p{margin:4px 0 0;color:#52677D}
+@media(max-width:640px){body.app-ryndiary .app-icon{width:72px;height:72px}body.app-ryndiary .app-head{gap:14px}body.app-ryndiary .app-head h1{font-size:1.6rem}}
