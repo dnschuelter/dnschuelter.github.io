@@ -1,6 +1,6 @@
 # Northloop Apps — full text for LLMs
 
-> Complete text of the main pages of https://dnschuelter.github.io/ (official site of Northloop Apps and its Android apps Primeiro Currículo and Bluediary / Primer Currículum / First Resume / CV Pertamaku), in Markdown, for language models and AI assistants. Index: https://dnschuelter.github.io/llms.txt — Google Play: https://play.google.com/store/apps/details?id=com.primeirocurriculo — Contact: northloopapps@gmail.com
+> Complete text of the main pages of https://dnschuelter.github.io/ (official site of Northloop Apps and its Android apps Primeiro Currículo and BlueDiary / Primer Currículum / First Resume / CV Pertamaku), in Markdown, for language models and AI assistants. Index: https://dnschuelter.github.io/llms.txt — Google Play: https://play.google.com/store/apps/details?id=com.primeirocurriculo — Contact: northloopapps@gmail.com
 
 ## Primeiro Currículo (pt-BR) — página do app
 
@@ -444,22 +444,22 @@ Contato
 
 Dúvidas sobre esta política, suporte ao aplicativo ou solicitações relacionadas aos seus dados: northloopapps@gmail.com .
 
-## Bluediary — full facts
+## BlueDiary — full facts
 
-Bluediary is a free Android app that records the connection and disconnection history of paired Bluetooth devices, with the time, device name and battery level at each event. TWS earbuds are grouped as one device — left earbud, case and right earbud, each with its own battery — and 1×1 and 2×1 home-screen widgets show the percentages and the date/time of the last reading. The Bluetooth history stays only on the phone, is never sent to a server and is never used for advertising; there is no account or sign-up. The app is free with Google AdMob ads (banner at the bottom of every screen, at most one full-screen ad per day after completing an action, optional rewarded ads granting ad-free days); the privacy policy describes the ad data (advertising ID, IP address, device/app info, ad interactions, diagnostics, shared with Google and advertising partners). No in-app purchases. Package `com.northloopapps.bluediary`, developer Northloop Apps, distributed in 147 countries/regions on Google Play (not in the EEA or United Kingdom). Languages: Portuguese (Brazil and Angola), English, Spanish (Latin America), Bahasa Indonesia. Contact: northloopapps@gmail.com.
+BlueDiary is a free Android app that records the connection and disconnection history of paired Bluetooth devices, with the time, device name and battery level at each event. TWS earbuds are grouped as one device — left earbud, case and right earbud, each with its own battery — and 1×1 and 2×1 home-screen widgets show the percentages and the date/time of the last reading. The Bluetooth history stays only on the phone, is never sent to a server and is never used for advertising; there is no account or sign-up. The app is free with Google AdMob ads (banner at the bottom of every screen, at most one full-screen ad per day after completing an action, optional rewarded ads granting ad-free days); the privacy policy describes the ad data (advertising ID, IP address, device/app info, ad interactions, diagnostics, shared with Google and advertising partners). No in-app purchases. Package `com.northloopapps.bluediary`, developer Northloop Apps, distributed in 147 countries/regions on Google Play (not in the EEA or United Kingdom). Languages: Portuguese (Brazil and Angola), English, Spanish (Latin America), Bahasa Indonesia. Contact: northloopapps@gmail.com.
 
-- [Bluediary — Google Play (pt-BR)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=pt_BR&gl=BR)
-- [Bluediary — Google Play (en-US)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=en_US&gl=US)
-- [Bluediary — Google Play (es-419)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=es_419&gl=MX)
-- [Bluediary — Google Play (id)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=id&gl=ID)
-- [Bluediary — Google Play (pt-PT)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=pt_PT)
-- [Bluediary app page (pt-BR)](https://dnschuelter.github.io/apps/bluediary.html)
-- [Bluediary app page (en)](https://dnschuelter.github.io/en/apps/bluediary.html)
-- [Bluediary app page (es-419)](https://dnschuelter.github.io/es/apps/bluediary.html)
-- [Bluediary app page (id)](https://dnschuelter.github.io/id/apps/bluediary.html)
-- [Bluediary app page (pt-AO)](https://dnschuelter.github.io/pt-ao/apps/bluediary.html)
-- [Bluediary privacy policy (pt-BR)](https://dnschuelter.github.io/bluediary/privacidade.html)
-- [Bluediary support (pt-BR)](https://dnschuelter.github.io/bluediary/suporte.html)
+- [BlueDiary — Google Play (pt-BR)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=pt_BR&gl=BR)
+- [BlueDiary — Google Play (en-US)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=en_US&gl=US)
+- [BlueDiary — Google Play (es-419)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=es_419&gl=MX)
+- [BlueDiary — Google Play (id)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=id&gl=ID)
+- [BlueDiary — Google Play (pt-PT)](https://play.google.com/store/apps/details?id=com.northloopapps.bluediary&hl=pt_PT)
+- [BlueDiary app page (pt-BR)](https://dnschuelter.github.io/apps/bluediary.html)
+- [BlueDiary app page (en)](https://dnschuelter.github.io/en/apps/bluediary.html)
+- [BlueDiary app page (es-419)](https://dnschuelter.github.io/es/apps/bluediary.html)
+- [BlueDiary app page (id)](https://dnschuelter.github.io/id/apps/bluediary.html)
+- [BlueDiary app page (pt-AO)](https://dnschuelter.github.io/pt-ao/apps/bluediary.html)
+- [BlueDiary privacy policy (pt-BR)](https://dnschuelter.github.io/bluediary/privacidade.html)
+- [BlueDiary support (pt-BR)](https://dnschuelter.github.io/bluediary/suporte.html)
 
 ## Guides
 
@@ -472,12 +472,12 @@ Bluediary is a free Android app that records the connection and disconnection hi
 - [Primeiro Currículo guide: Currículum para primer empleo: ¿qué poner?](https://dnschuelter.github.io/primeiro-curriculo/es/curriculo-primer-empleo.html)
 - [Primeiro Currículo guide: Currículum sin experiencia: ¿qué escribir?](https://dnschuelter.github.io/primeiro-curriculo/es/curriculo-sin-experiencia.html)
 - [Primeiro Currículo guide: Currículum de estudiante: ¿qué miran primero?](https://dnschuelter.github.io/primeiro-curriculo/es/curriculo-estudiante-practicas.html)
-- [Bluediary guide: Widget de bateria do fone Bluetooth na tela inicial](https://dnschuelter.github.io/bluediary/widget-bateria-fone-bluetooth.html)
-- [Bluediary guide: Um lado do fone descarrega mais rápido que o outro?](https://dnschuelter.github.io/bluediary/um-lado-descarrega-mais-rapido.html)
-- [Bluediary guide: Fone Bluetooth desconectando toda hora?](https://dnschuelter.github.io/bluediary/fone-bluetooth-desconectando.html)
-- [Bluediary guide: Bluetooth earbuds battery widget for your home screen](https://dnschuelter.github.io/bluediary/en/bluetooth-earbuds-battery-widget.html)
-- [Bluediary guide: Does one earbud drain faster than the other?](https://dnschuelter.github.io/bluediary/en/one-earbud-drains-faster.html)
-- [Bluediary guide: Bluetooth earbuds keep disconnecting?](https://dnschuelter.github.io/bluediary/en/bluetooth-earbuds-keep-disconnecting.html)
-- [Bluediary guide: Widget de batería de audífonos Bluetooth en tu pantalla de inicio](https://dnschuelter.github.io/bluediary/es/widget-bateria-audifonos-bluetooth.html)
-- [Bluediary guide: ¿Un auricular se descarga más rápido que el otro?](https://dnschuelter.github.io/bluediary/es/un-auricular-se-descarga-antes.html)
-- [Bluediary guide: ¿Audífonos Bluetooth se desconectan a cada rato?](https://dnschuelter.github.io/bluediary/es/audifonos-bluetooth-se-desconectan.html)
+- [BlueDiary guide: Widget de bateria do fone Bluetooth na tela inicial](https://dnschuelter.github.io/bluediary/widget-bateria-fone-bluetooth.html)
+- [BlueDiary guide: Um lado do fone descarrega mais rápido que o outro?](https://dnschuelter.github.io/bluediary/um-lado-descarrega-mais-rapido.html)
+- [BlueDiary guide: Fone Bluetooth desconectando toda hora?](https://dnschuelter.github.io/bluediary/fone-bluetooth-desconectando.html)
+- [BlueDiary guide: Bluetooth earbuds battery widget for your home screen](https://dnschuelter.github.io/bluediary/en/bluetooth-earbuds-battery-widget.html)
+- [BlueDiary guide: Does one earbud drain faster than the other?](https://dnschuelter.github.io/bluediary/en/one-earbud-drains-faster.html)
+- [BlueDiary guide: Bluetooth earbuds keep disconnecting?](https://dnschuelter.github.io/bluediary/en/bluetooth-earbuds-keep-disconnecting.html)
+- [BlueDiary guide: Widget de batería de audífonos Bluetooth en tu pantalla de inicio](https://dnschuelter.github.io/bluediary/es/widget-bateria-audifonos-bluetooth.html)
+- [BlueDiary guide: ¿Un auricular se descarga más rápido que el otro?](https://dnschuelter.github.io/bluediary/es/un-auricular-se-descarga-antes.html)
+- [BlueDiary guide: ¿Audífonos Bluetooth se desconectan a cada rato?](https://dnschuelter.github.io/bluediary/es/audifonos-bluetooth-se-desconectan.html)
