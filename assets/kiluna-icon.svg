@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#131951"/>
-  <path fill="#0E86F7" fill-rule="evenodd" d="M155 288 V174 A69 69 0 0 1 224 105 H288 A69 69 0 0 1 357 174 V288 Z M201 288 V174 A23 23 0 0 1 224 151 H288 A23 23 0 0 1 311 174 V288 Z"/>
-  <clipPath id="body"><circle cx="256" cy="332" r="116"/></clipPath>
-  <circle cx="256" cy="332" r="116" fill="#131951"/>
-  <g clip-path="url(#body)"><circle cx="220" cy="332" r="102" fill="#FFFFFF"/></g>
-  <circle cx="256" cy="332" r="111" fill="none" stroke="#FFFFFF" stroke-width="10"/>
-</svg>
